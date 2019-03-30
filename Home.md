@@ -1,0 +1,2 @@
+
+Contains the working executable programs for the course of " Design and Analysis of Algorithms " in 5th semester taught at IUST,JK . It also contains pdf for each code file and a single combined PDF for all named "AllPrograms" . These programs have been mostly written by taking conceptual reference by Algorithms taught by Mr. Abdul Bari , for which the course can be found at YouTube.
